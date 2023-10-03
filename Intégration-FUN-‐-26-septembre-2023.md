@@ -22,3 +22,4 @@ Stéphane en fin de réunion.
 - validation des vidéos le plus rapidement possible (par chaque auteur)
 - préparation des quiz pour chaque module selon objectifs du module (par chaque auteur)
 - recherche d'illustrations pour le [teaser](https://github.com/pharo-mooc/AdvancedOODesign/blob/master/Modules/teaser.md) (par chaque auteur)
+- production d'une fiche des termes techniques à conserver en anglais, lors de la traduction des sous-titres vers le français.
