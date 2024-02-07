@@ -8,7 +8,7 @@ Présents : Luc, Sabah, Sherazade, Marie et Stéphane
 * Intégration des exercices pdf de façon indépendante après chaque module
 * Pas besoin de bêta-tests pour les exercices pdf
 * Intégration d’un parcours newbie + ajout d’un icone
-* Utilisation du github du mooc pour déposer des issues si il y a un des besoins de correction des vidéos : pharo fait les corrections des slides en pdf dans le suivi de l’issue
+* Utilisation du github du mooc pour déposer des issues si il y des besoins de correction des vidéos : pharo fait les corrections des slides en pdf dans le suivi de l’issue
 * Sortie du MOOC avant les vacances d’été 
 
 ### Todos ILL
