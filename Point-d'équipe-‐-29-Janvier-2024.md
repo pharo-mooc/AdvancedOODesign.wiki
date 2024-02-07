@@ -12,7 +12,7 @@ Présents : Luc, Sabah, Sherazade, Marie et Stéphane
 * Sortie du MOOC avant les vacances d’été 
 
 ### Todos ILL
-* Transmettre les .srt validés des vidéos module par module 
+* Transmettre les sous-titres validés des vidéos, module par module (format .srt)
 * Si on a une demande de relecture pour les sous-titres, transmettre les demandes sur GitHub (issues) en mentionnant l'auteur concerné.
 * Intégrer les quiz des 3 premiers modules sur FUN avant les vacances de février (24 fevrier).
 ### Todos Pharo team
