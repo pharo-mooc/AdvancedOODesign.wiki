@@ -3,15 +3,10 @@ Présents : Sabah, Sherazade, Pablo, Luc et Guillermo
 ### Principales conclusions
 #### Planning :
 #### Bêta-tests : 
-* M0-M1-M2-M3 et M4 disponibles sur FUN
-* Il manque les explications des modules 4 à 10. 
-* Questions du module 10 à revoir
-* Il nous faut une demi-journée pour implémenter un module
-#### Vidéos : 
-* Elles sont toutes prêtes (dernier transfert, mail du 11 mars 2024)
-* Discussion autour d’une implémentation sur Youtube après la sortie du MOOC
-* Sherazade transfère les objectifs de chaque vidéo à Stéphane pour rédiger les descriptifs.
-#### Sous-titres :
+* 
+#### Communication : 
+* 
+#### Questionnaire :
 * Les corrections de toutes les vidéos du MOOC ont été faites
 * Stéphane va les transmettre à des apprenants pour les sous-titres en d’autres langues
 * Évaluation : Les points des quiz de M0 compteront en bonus dans la note finale
