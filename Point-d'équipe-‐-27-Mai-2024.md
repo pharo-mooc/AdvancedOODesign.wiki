@@ -49,6 +49,7 @@ Présents : Sabah, Sherazade, Pablo, Luc et Guillermo
 ### Todos ILL
 * Démarrage de la com dès reception du hashtag 
 * Prise de contact avec Marcus
+* Kit de com à envoyer
 * Finir la ré-ingéniérie du MOOC: intro, page discord, pages video (intégrer vignettes) et quiz
 * Rédiger le contenu des Open Badges
 * Créer les questionnaires de début et fin de MOOC
