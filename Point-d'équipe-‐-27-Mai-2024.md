@@ -52,3 +52,5 @@ Présents : Sabah, Sherazade, Pablo, Luc et Guillermo
 * Finir la ré-ingéniérie du MOOC: intro, page discord, pages video (intégrer vignettes) et quiz
 * Rédiger le contenu des Open Badges
 * Créer les questionnaires de début et fin de MOOC
+
+**Prochaine réunion le lundi 10 juin de 9h30 à 11h**
