@@ -36,7 +36,7 @@ Possède des acteurs locaux : https://www.devlog.cnrs.fr/reseau/ --> voir si c'e
 
 ## Todos 
 ### Todos Pharo Team
-- Corriger slides M2S1 erreur slide 9 et M2S5 erreur slide 5
+- Corriger slides **M2S1 slide 9** et **M2S5 slide 5**
 - Valider le message qui sera publié module 0 - page overview: 
 > This module 0 has been written for Pharo 8 and all the rest of the this MOOC uses Pharo 12.
 You can directly use Pharo 12 for this module 0 but you should expect some minor changes such as the class definition:
