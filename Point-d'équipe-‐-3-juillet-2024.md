@@ -21,16 +21,16 @@ You can directly use Pharo 12 for this module 0 but you should expect some minor
 
 ### Communication : 
 * Point nombre d'inscrits --> 633 au 03/07/24
-* **Podcast**  https://codeforthought.buzzsprout.com . Podcast communautaire destiné aux ingénieurs en logiciel de recherche créé par Peter Schmidt. 
+* **Podcast**  https://codeforthought.buzzsprout.com . Le podcast pour lequel des scientifiques qui viennent de sortir un MOOC ont participé, nous a été proposé par une collègue. C'est un podcast communautaire destiné aux ingénieurs en logiciel de recherche créé par Peter Schmidt. 
 Début 2023, il a dépassé les 10000 téléchargements au total, avec des téléchargements mensuels de 800 à 1000 constant. 
 Ils sont diffusés sur leur site,  YouTube et toutes les plateformes de streaming.
---> Public anglais et Allemand principalement, ils sont en recherche de volontaires pour démarrer des podcasts en Français dès la rentrée. **Si intéressé, contacter code4thought <code4thought@proton.me> et Ghislain <ghisvail@gmail.com>**
+--> Public anglais et Allemand principalement, ils sont en recherche de volontaires pour démarrer des podcasts en Français dès la rentrée. ** Si vous êtes intéressés, merci de nous indiquer si vous souhaitez participer et/ou si vous avez besoin d'être accompagné dans la démarche. Si oui, contactez code4thought <code4thought@proton.me> et Ghislain <ghisvail@gmail.com>**
 
 **Les consignes détaillées :**
 ![image](https://github.com/pharo-mooc/AdvancedOODesign/assets/143620364/fa7d4084-a4e8-47de-ade1-2046262704c6)
 
-* Liste de diffusion **Devlog** pour communiquer sur la sortie du MOOC. [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) est le Réseau National des acteurs du Développement LOGiciel au sein de l’Enseignement Supérieur et de la Recherche. 
-Possède des acteurs locaux : https://www.devlog.cnrs.fr/reseau/ --> voir si c'est possible de communiquer sur la sortie du MOOC.
+* [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) est le Réseau National des acteurs du Développement LOGiciel au sein de l’Enseignement Supérieur et de la Recherche qui permet les échanges entre acteurs du développement logiciel au sein de l’ESR repose entre autre sur des réseaux/structures de développeurs.
+Les acteurs locaux : https://www.devlog.cnrs.fr/reseau/ . Les scientifiques avec lesquels nous travaillons diffusent aussi les MOOC sur ces réseaux. Qu'en pensez-vous ? Contacter [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) ou le réseau [MIn2RIEN](https://www.devlog.cnrs.fr/reseau/) basé dans la région Haut-de-France pour communiquer sur la sortie du MOOC.
 * La com par mail aux apprenants du MOOCs Sickit et Python est en cours.
 * Le témoignage Discord transmis par Stephane sera publié sur les RS du Learning lab.
 
@@ -43,8 +43,8 @@ You can directly use Pharo 12 for this module 0 but you should expect some minor
 
 >![image](https://github.com/pharo-mooc/AdvancedOODesign/assets/143620364/7781653b-a7b8-4d90-9f8c-f03ad93701ec)
 
-- Voir si le podcast https://codeforthought.buzzsprout.com vous intéresse. Si oui contacter code4thought <code4thought@proton.me> et Ghislain <ghisvail@gmail.com>
-- Contacter [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) ou le réseau [MIn2RIEN](https://www.devlog.cnrs.fr/reseau/)  basé dans la région Haut-de-France pour communiquer sur la sortie du MOOC.
+- Voir si le podcast https://codeforthought.buzzsprout.com vous intéresse. Si oui, contactez code4thought <code4thought@proton.me> et Ghislain <ghisvail@gmail.com>
+- Contacter le réseau national [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) ou le réseau régional [MIn2RIEN](https://www.devlog.cnrs.fr/reseau/) basé dans la région Haut-de-France pour communiquer sur la sortie du MOOC.
 
 ### Todos ILL
 - Ajouter le message d'alerte au Module 0 - overview, une fois qu'il a été validé.
