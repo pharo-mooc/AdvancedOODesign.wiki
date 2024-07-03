@@ -23,16 +23,16 @@ You can directly use Pharo 12 for this module 0 but you should expect some minor
 * Point nombre d'inscrits --> 633 au 03/07/24
 * **Podcast**  https://codeforthought.buzzsprout.com . Podcast communautaire destiné aux ingénieurs en logiciel de recherche créé par Peter Schmidt. 
 Début 2023, il a dépassé les 10000 téléchargements au total, avec des téléchargements mensuels de 800 à 1000 constant. 
-Ils sont diffusés sur leur site,  YouTube et toutes les plateforme de streaming.
+Ils sont diffusés sur leur site,  YouTube et toutes les plateformes de streaming.
 --> Public anglais et Allemand principalement, ils sont en recherche de volontaires pour démarrer des podcasts en Français dès la rentrée. **Si intéressé, contacter code4thought <code4thought@proton.me> et Ghislain <ghisvail@gmail.com>**
 
 **Les consignes détaillées :**
 ![image](https://github.com/pharo-mooc/AdvancedOODesign/assets/143620364/fa7d4084-a4e8-47de-ade1-2046262704c6)
 
-* Liste de diffusion **Devlog** pour communiquer sur la sortie du MOOC. [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) est Réseau National des acteurs du Développement LOGiciel au sein de l’Enseignement Supérieur et de la Recherche. 
-Possède des acteurs locaux : https://www.devlog.cnrs.fr/reseau/ --> voir si c'est possible de communiquer sur le MOOC
-* La com par mail aux apprenants du MOOCs Sickit et Python est en cours
-* Le témoignage Discord transmis par Stephane sera publié sur les RS du Learning lab
+* Liste de diffusion **Devlog** pour communiquer sur la sortie du MOOC. [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) est le Réseau National des acteurs du Développement LOGiciel au sein de l’Enseignement Supérieur et de la Recherche. 
+Possède des acteurs locaux : https://www.devlog.cnrs.fr/reseau/ --> voir si c'est possible de communiquer sur la sortie du MOOC.
+* La com par mail aux apprenants du MOOCs Sickit et Python est en cours.
+* Le témoignage Discord transmis par Stephane sera publié sur les RS du Learning lab.
 
 ## Todos 
 ### Todos Pharo Team
