@@ -1,7 +1,7 @@
 Présents : Sabah, Sherazade, Pablo et Luc 
 
 ## Principales conclusions
-### Ajustements MOOC : 
+### Corrections MOOC : 
 1. Demande de clarification Quiz **M1S6Q1** : 
 >_Hi, thank you for the excellent MOOC. I just completed Module 1. The quizzes really help. But have a question about Quiz question **1.6.1**: 'What are the principles illustrated by the case study shown in the video 6 titled "Reification and delegation"?'. It's a multi select multiple choice question. One of the answers - "Introduce objects that are responsible for doing a treatment and send them orders" - seem ambiguous. Anyone else has the same thought, could it be rephrased.._
 - Luc propose de clarifier: Introduce objects that are responsible for doing a treatment and send them orders -> Represents treatements as objects and send them orders
