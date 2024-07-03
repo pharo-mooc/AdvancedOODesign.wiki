@@ -30,7 +30,7 @@ Ils sont diffusés sur leur site,  YouTube et toutes les plateformes de streamin
 ![image](https://github.com/pharo-mooc/AdvancedOODesign/assets/143620364/fa7d4084-a4e8-47de-ade1-2046262704c6)
 
 * [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) est le Réseau National des acteurs du Développement LOGiciel au sein de l’Enseignement Supérieur et de la Recherche qui permet les échanges entre acteurs du développement logiciel au sein de l’ESR repose entre autre sur des réseaux/structures de développeurs.
-Les acteurs locaux : https://www.devlog.cnrs.fr/reseau/ . Les scientifiques avec lesquels nous travaillons diffusent aussi les MOOC sur ces réseaux. Qu'en pensez-vous ? Contacter [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) ou le réseau [MIn2RIEN](https://www.devlog.cnrs.fr/reseau/) basé dans la région Haut-de-France pour communiquer sur la sortie du MOOC.
+Les acteurs locaux : https://www.devlog.cnrs.fr/reseau/ . Les scientifiques avec lesquels nous travaillons diffusent aussi les MOOC sur ces réseaux. **Qu'en pensez-vous ? Contacter [DevLog](https://www.devlog.cnrs.fr/reseau/presentation/) ou le réseau [MIn2RIEN](https://www.devlog.cnrs.fr/reseau/) basé dans la région Haut-de-France pour communiquer sur la sortie du MOOC.**
 * La com par mail aux apprenants du MOOCs Sickit et Python est en cours.
 * Le témoignage Discord transmis par Stephane sera publié sur les RS du Learning lab.
 
