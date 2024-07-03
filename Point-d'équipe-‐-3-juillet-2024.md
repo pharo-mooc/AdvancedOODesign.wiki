@@ -50,3 +50,5 @@ You can directly use Pharo 12 for this module 0 but you should expect some minor
 - Ajouter le message d'alerte au Module 0 - overview, une fois qu'il a été validé.
 - Modifier vidéos M2S1 et M2S5, une fois les corrections apportées.
 - Communiquer par mail aux apprenants du MOOCs SickitLearn et Python. 
+
+**--> prochaine réunion début septembre pour un 1er bilan du MOOC (profil des apprenants, analyse des réponses aux quiz**
